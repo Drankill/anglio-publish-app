@@ -3442,7 +3442,7 @@
     "due_at": "2026-11-28T08:00:00.000Z",
     "post_id": "6b0626f09192919413269de8",
     "relais": [],
-    "nettoye": false
+    "nettoye": true
   },
   {
     "dossier": "2026-11-05-13-cours-21-reglement-mar",
@@ -3451,7 +3451,7 @@
     "due_at": "2026-11-28T12:00:00.000Z",
     "post_id": "6b06a6870babbb7dab4cb444",
     "relais": [],
-    "nettoye": false
+    "nettoye": true
   },
   {
     "dossier": "2026-11-05-14-document-enregistrement-universel",
@@ -3460,7 +3460,7 @@
     "due_at": "2026-11-28T17:00:00.000Z",
     "post_id": "6b0738beebbe940776ad06d1",
     "relais": [],
-    "nettoye": false
+    "nettoye": true
   },
   {
     "dossier": "2026-11-05-15-greenwashing",
