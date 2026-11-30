@@ -3469,7 +3469,7 @@
     "due_at": "2026-11-29T08:00:00.000Z",
     "post_id": "6b0738bf26006f0325dca11b",
     "relais": [],
-    "nettoye": false
+    "nettoye": true
   },
   {
     "dossier": "2026-11-05-16-commission-de-surperformance",
@@ -3478,6 +3478,6 @@
     "due_at": "2026-11-29T12:00:00.000Z",
     "post_id": "6b086a7cce64081689da1004",
     "relais": [],
-    "nettoye": false
+    "nettoye": true
   }
 ]
